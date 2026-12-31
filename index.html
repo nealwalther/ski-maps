@@ -27,6 +27,7 @@ h1{font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:600}
 nav{position:sticky;top:0;z-index:5;background:#072f63;color:#fff}nav .in{display:flex;gap:2px;justify-content:space-between;padding:0 6px}
 nav a{flex:none;color:#fff;text-decoration:none;font-size:clamp(12.5px,3.6vw,18px);padding:0 4px;min-height:48px;display:flex;align-items:center;border-bottom:4px solid transparent;border-top:4px solid transparent}
 nav a[aria-current]{border-bottom-color:#ff8a52;font-weight:600}nav a:focus-visible{outline:3px solid #ff8a52;outline-offset:-3px}
+@media(max-width:540px){nav .lg{display:none}}@media(max-width:374px){nav a{padding:0 2px}}
 @media(min-width:700px){nav .in{justify-content:flex-start;gap:22px;padding:0 max(16px,3vw)}}
 [hidden]{display:none!important}h1:focus{outline:none}section{scroll-margin-top:60px}
 #hh{background:var(--head);color:#fff;padding:26px 0}#hs{margin-top:8px}
@@ -36,7 +37,7 @@ nav a[aria-current]{border-bottom-color:#ff8a52;font-weight:600}nav a:focus-visi
 .tx{padding:14px 14px 16px;display:flex;flex-direction:column;gap:2px;font-size:15px;color:var(--mut)}.tx strong{font-size:22px;line-height:1.15;font-weight:600;color:var(--ink)}.tx b{font-size:19px;font-weight:600;color:var(--ink);margin-top:8px}
 .bar{height:8px;border-radius:4px;background:var(--line);margin:4px 0 6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--open)}
 </style>
-<nav aria-label="Ski areas"><div class="in"><a href="#home">Home</a><a href="#nubs-nob">Nub's</a><a href="#boyne-mountain">Boyne</a><a href="#the-highlands">Highlands</a><a href="#crystal-mountain">Crystal</a><a href="#perfect-north">Perfect North</a></div></nav>
+<nav aria-label="Ski areas"><div class="in"><a href="#home">Home</a><a href="overview/index.html">Weather</a><a href="#nubs-nob">Nub's</a><a href="#boyne-mountain">Boyne</a><a href="#the-highlands">Highlands</a><a href="#crystal-mountain">Crystal</a><a href="#perfect-north">Perfect<span class="lg">&nbsp;North</span></a></div></nav>
 <div id="home"><div id="hh"><div class="in"><h1 id="ht" tabindex="-1">Michigan and Indiana ski maps</h1><p id="hs" aria-live="polite">Loading the latest reports…</p></div></div><div class="in"><ul id="cards"></ul></div></div>
 <div id="site" hidden>
 <header><div class="in"><h1 id="title" tabindex="-1">Open terrain</h1><p id="when" aria-live="polite">Loading the latest report…</p><p id="warn" hidden></p><div id="facts"></div></div></header>
