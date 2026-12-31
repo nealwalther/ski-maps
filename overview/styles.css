@@ -15,7 +15,17 @@
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 body { margin: 0; background: var(--page); color: var(--ink); font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
-main { max-width: 1200px; margin: 0 auto; padding: 24px 16px; }
+/* Link bar, matching ../index.html */
+nav { position: sticky; top: 0; z-index: 5; background: #072f63; color: #fff; font: 17px/1.5 Jost, Futura, "Century Gothic", sans-serif; }
+nav .in { max-width: 1240px; margin: auto; display: flex; gap: 2px; justify-content: space-between; padding: 0 6px; }
+nav a { flex: none; color: #fff; text-decoration: none; font-size: clamp(12.5px, 3.6vw, 18px); padding: 0 4px; min-height: 48px; display: flex; align-items: center; border-bottom: 4px solid transparent; border-top: 4px solid transparent; }
+nav a[aria-current] { border-bottom-color: #ff8a52; font-weight: 600; }
+nav a:focus-visible { outline: 3px solid #ff8a52; outline-offset: -3px; }
+@media (max-width: 540px) { nav .lg { display: none; } }
+@media (max-width: 374px) { nav a { padding: 0 2px; } }
+@media (min-width: 700px) { nav .in { justify-content: flex-start; gap: 22px; padding: 0 max(16px, 3vw); } }
+main { max-width: 1240px; margin: 0 auto; padding: 24px max(16px, 3vw); }
+#detail { scroll-margin-top: 60px; }
 header { display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; align-items: end; }
 h1 { margin: 0; font-size: 28px; line-height: 1.2; }
 h2 { margin: 0; font-size: 17px; }
