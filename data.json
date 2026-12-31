@@ -1,0 +1,323 @@
+{
+ "updated": "2026-12-31T22:52:46Z",
+ "docs": {
+  "2026-12-28": {
+   "runs": 9,
+   "lifts": 7
+  },
+  "2026-12-29": {
+   "runs": 10,
+   "lifts": 7
+  },
+  "2026-12-30": {
+   "runs": 10,
+   "lifts": 7
+  },
+  "2026-12-31": {
+   "runs": 10,
+   "lifts": 7
+  },
+  "boyne-2026-12-31": {
+   "runs": 8,
+   "lifts": 5
+  },
+  "boyne-current": {
+   "reportDate": "2026-12-31",
+   "checkedAt": "2026-12-31T20:48:00Z",
+   "base": "20\"",
+   "newSnow": "0\"",
+   "surface": "Machine groomed, variable",
+   "note": "",
+   "openRuns": [
+    "Boyneland",
+    "Deer Run",
+    "Kircher's Corner",
+    "Pierson",
+    "Victor",
+    "Center McLouth",
+    "North McLouth",
+    "South McLouth"
+   ],
+   "openLifts": [
+    "Boyneland",
+    "Hemlock",
+    "Estelle's Way",
+    "Mountain Express",
+    "Victor"
+   ],
+   "snowPast": [
+    {
+     "date": "2026-12-29",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "in": 0.0
+    }
+   ],
+   "snowNext": [
+    {
+     "date": "2027-01-01",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "in": 0.0
+    }
+   ],
+   "snowToday": 0.0
+  },
+  "crystal-2026-12-31": {
+   "runs": 12,
+   "lifts": 5
+  },
+  "crystal-current": {
+   "reportDate": "2026-12-31",
+   "checkedAt": "2026-12-31T20:47:00Z",
+   "base": "16-24\"",
+   "newSnow": "0\"",
+   "note": "",
+   "openRuns": [
+    "Giggles",
+    "Cheers To Lou",
+    "Tuck's",
+    "Buck",
+    "Gorge",
+    "Lower Gorge",
+    "Main Street",
+    "Jester's Alley",
+    "Emmy",
+    "Loki",
+    "Thor",
+    "Learning Area"
+   ],
+   "openLifts": [
+    "Buck",
+    "Crystal Clipper",
+    "Loki",
+    "Long Carpet",
+    "Short Carpet"
+   ],
+   "snowPast": [
+    {
+     "date": "2026-12-29",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "in": 0.0
+    }
+   ],
+   "snowNext": [
+    {
+     "date": "2027-01-01",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "in": 0.0
+    }
+   ],
+   "snowToday": 0.0
+  },
+  "current": {
+   "reportDate": "2026-12-31",
+   "checkedAt": "2026-12-31T18:09:03Z",
+   "base": "Up to 24\"",
+   "newSnow": "0\"",
+   "surface": "Machine groomed",
+   "snow7": "3\"",
+   "night": "Begins January 5",
+   "note": "",
+   "openRuns": [
+    "Easy Mile",
+    "The Ridge",
+    "Smokey",
+    "Sno Pro",
+    "Big Time",
+    "Terrain Parks",
+    "Smooth Sailing",
+    "Valley",
+    "Ramblewood",
+    "Southwest Passage",
+    "Gator's Alley"
+   ],
+   "openLifts": [
+    "Green Lift",
+    "Red Lift",
+    "Brown Lift",
+    "Orange Lift",
+    "Purple Lift",
+    "Yellow Lift",
+    "Space Worm"
+   ],
+   "snowPast": [
+    {
+     "date": "2026-12-29",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "in": 0.0
+    }
+   ],
+   "snowNext": [
+    {
+     "date": "2027-01-01",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "in": 0.0
+    }
+   ],
+   "snowToday": 1.0
+  },
+  "highlands-2026-12-31": {
+   "runs": 7,
+   "lifts": 5
+  },
+  "highlands-current": {
+   "reportDate": "2026-12-31",
+   "checkedAt": "2026-12-31T20:47:00Z",
+   "base": "25\"",
+   "newSnow": "0\"",
+   "surface": "Machine groomed, variable",
+   "note": "",
+   "openRuns": [
+    "Boardwalk",
+    "Magic Carpet Area",
+    "Rattle Snake Run",
+    "Valley View",
+    "Heather",
+    "MacGully",
+    "North Challenger"
+   ],
+   "openLifts": [
+    "Camelot 6",
+    "Challenger",
+    "Heather Express",
+    "Magic Carpet",
+    "Renate's Express"
+   ],
+   "snowPast": [
+    {
+     "date": "2026-12-29",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "in": 0.0
+    }
+   ],
+   "snowNext": [
+    {
+     "date": "2027-01-01",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "in": 0.0
+    }
+   ],
+   "snowToday": 1.0
+  },
+  "pns-2026-12-31": {
+   "runs": 14,
+   "lifts": 4
+  },
+  "pns-current": {
+   "reportDate": "2026-12-31",
+   "checkedAt": "2026-12-31T21:39:50Z",
+   "base": "7-17\"",
+   "newSnow": "0\"",
+   "surface": "Machine groomed",
+   "snow7": "0\"",
+   "note": "",
+   "openRuns": [
+    "Broadway",
+    "Call Back",
+    "Cat Walk",
+    "Rehearsal",
+    "Understudy",
+    "Audition",
+    "Clyde's Super Slide",
+    "Jam Session",
+    "Rewind",
+    "Ski Wiz",
+    "The Far Side",
+    "The Meadow",
+    "Tuff Enuff",
+    "Center Stage",
+    "Jam Session Beginner Park"
+   ],
+   "openLifts": [
+    "Blue Chair",
+    "Green Chair",
+    "Orange Chair",
+    "Red Chair"
+   ],
+   "snowPast": [
+    {
+     "date": "2026-12-29",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-30",
+     "in": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "in": 0.0
+    }
+   ],
+   "snowNext": [
+    {
+     "date": "2027-01-01",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-02",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-03",
+     "in": 0.0
+    }
+   ],
+   "snowToday": 0.0
+  }
+ }
+}
