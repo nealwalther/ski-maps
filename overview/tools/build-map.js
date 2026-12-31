@@ -1,5 +1,5 @@
 // Regenerates map-data.js from the public-domain US Census outlines in us-atlas.
-//   npm install --no-save us-atlas@3 topojson-client@3 && node tools/build-map.js
+//   npm install --no-save us-atlas@3 topojson-client@3 && node overview/tools/build-map.js
 const fs = require("fs"), path = require("path");
 const { feature } = require("topojson-client");
 const atlas = require("us-atlas/states-10m.json");

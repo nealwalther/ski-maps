@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ski Maps: Michigan and Indiana</title>
+<meta name="description" content="Snow and weather at ski resorts in Michigan and Indiana.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <div>
+      <h1>Ski Maps</h1>
+      <p>Snow and weather at Michigan and Indiana ski resorts</p>
+    </div>
+    <div class="status"><span id="status" role="status">Loading conditions…</span> <button id="refresh" type="button">Refresh</button></div>
+  </header>
+
+  <div class="filters">
+    <label>Region
+      <select id="region">
+        <option value="all">All resorts</option>
+        <option value="up">Upper Peninsula</option>
+        <option value="lp">Lower Peninsula</option>
+        <option value="in">Indiana</option>
+      </select>
+    </label>
+    <label>Show
+      <select id="metric">
+        <option value="next">Snow, next 3 days</option>
+        <option value="past">Snow, past 24 hours</option>
+        <option value="ground">Natural snow on ground</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="layout">
+    <section class="card map" aria-labelledby="map-title">
+      <h2 id="map-title"></h2>
+      <div id="legend" class="legend"></div>
+      <svg id="map" role="group" aria-labelledby="map-title"></svg>
+    </section>
+    <div class="side">
+      <section class="card" id="detail" aria-label="Selected resort"></section>
+      <section class="card">
+        <h2>All conditions</h2>
+        <div class="scroll"><table>
+          <thead><tr><th scope="col">Resort</th><th scope="col">Now</th><th scope="col">Past 24 h</th><th scope="col">On ground</th><th scope="col">Next 3 days</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table></div>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <p>These are weather-model estimates, not resort reports. They leave out machine-made snow and don't say which lifts or trails are open. Check the resort's own site before you go.</p>
+    <p>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0).</p>
+  </footer>
+</main>
+<div id="tip" hidden></div>
+<script src="map-data.js"></script>
+<script src="resorts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
