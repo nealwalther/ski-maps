@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:52:46Z",
+ "updated": "2027-01-01T14:51:20Z",
  "docs": {
   "2026-12-28": {
    "runs": 9,
@@ -17,15 +17,23 @@
    "runs": 10,
    "lifts": 7
   },
+  "2027-01-01": {
+   "runs": 10,
+   "lifts": 7
+  },
   "boyne-2026-12-31": {
    "runs": 8,
    "lifts": 5
   },
+  "boyne-2027-01-01": {
+   "runs": 8,
+   "lifts": 5
+  },
   "boyne-current": {
-   "reportDate": "2026-12-31",
-   "checkedAt": "2026-12-31T20:48:00Z",
+   "reportDate": "2027-01-01",
+   "checkedAt": "2027-01-01T14:09:56Z",
    "base": "20\"",
-   "newSnow": "0\"",
+   "newSnow": "1\"",
    "surface": "Machine groomed, variable",
    "note": "",
    "openRuns": [
@@ -47,29 +55,29 @@
    ],
    "snowPast": [
     {
-     "date": "2026-12-29",
-     "in": 0.0
-    },
-    {
      "date": "2026-12-30",
      "in": 0.0
     },
     {
      "date": "2026-12-31",
      "in": 0.0
-    }
-   ],
-   "snowNext": [
+    },
     {
      "date": "2027-01-01",
      "in": 0.0
-    },
+    }
+   ],
+   "snowNext": [
     {
      "date": "2027-01-02",
      "in": 0.0
     },
     {
      "date": "2027-01-03",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-04",
      "in": 0.0
     }
    ],
@@ -79,9 +87,13 @@
    "runs": 12,
    "lifts": 5
   },
+  "crystal-2027-01-01": {
+   "runs": 13,
+   "lifts": 5
+  },
   "crystal-current": {
-   "reportDate": "2026-12-31",
-   "checkedAt": "2026-12-31T20:47:00Z",
+   "reportDate": "2027-01-01",
+   "checkedAt": "2027-01-01T14:09:56Z",
    "base": "16-24\"",
    "newSnow": "0\"",
    "note": "",
@@ -95,6 +107,7 @@
     "Main Street",
     "Jester's Alley",
     "Emmy",
+    "Interlochen Arts Ave",
     "Loki",
     "Thor",
     "Learning Area"
@@ -108,23 +121,19 @@
    ],
    "snowPast": [
     {
-     "date": "2026-12-29",
-     "in": 0.0
-    },
-    {
      "date": "2026-12-30",
      "in": 0.0
     },
     {
      "date": "2026-12-31",
      "in": 0.0
-    }
-   ],
-   "snowNext": [
+    },
     {
      "date": "2027-01-01",
      "in": 0.0
-    },
+    }
+   ],
+   "snowNext": [
     {
      "date": "2027-01-02",
      "in": 0.0
@@ -132,15 +141,19 @@
     {
      "date": "2027-01-03",
      "in": 0.0
+    },
+    {
+     "date": "2027-01-04",
+     "in": 0.0
     }
    ],
    "snowToday": 0.0
   },
   "current": {
-   "reportDate": "2026-12-31",
-   "checkedAt": "2026-12-31T18:09:03Z",
+   "reportDate": "2027-01-01",
+   "checkedAt": "2027-01-01T14:09:56Z",
    "base": "Up to 24\"",
-   "newSnow": "0\"",
+   "newSnow": "Dusting",
    "surface": "Machine groomed",
    "snow7": "3\"",
    "night": "Begins January 5",
@@ -169,23 +182,19 @@
    ],
    "snowPast": [
     {
-     "date": "2026-12-29",
-     "in": 0.0
-    },
-    {
      "date": "2026-12-30",
      "in": 0.0
     },
     {
      "date": "2026-12-31",
      "in": 0.0
-    }
-   ],
-   "snowNext": [
+    },
     {
      "date": "2027-01-01",
      "in": 0.0
-    },
+    }
+   ],
+   "snowNext": [
     {
      "date": "2027-01-02",
      "in": 0.0
@@ -193,17 +202,25 @@
     {
      "date": "2027-01-03",
      "in": 0.0
+    },
+    {
+     "date": "2027-01-04",
+     "in": 0.0
     }
    ],
-   "snowToday": 1.0
+   "snowToday": 0.0
   },
   "highlands-2026-12-31": {
    "runs": 7,
    "lifts": 5
   },
+  "highlands-2027-01-01": {
+   "runs": 8,
+   "lifts": 5
+  },
   "highlands-current": {
-   "reportDate": "2026-12-31",
-   "checkedAt": "2026-12-31T20:47:00Z",
+   "reportDate": "2027-01-01",
+   "checkedAt": "2027-01-01T14:09:56Z",
    "base": "25\"",
    "newSnow": "0\"",
    "surface": "Machine groomed, variable",
@@ -215,7 +232,8 @@
     "Valley View",
     "Heather",
     "MacGully",
-    "North Challenger"
+    "North Challenger",
+    "South Challenger"
    ],
    "openLifts": [
     "Camelot 6",
@@ -226,23 +244,19 @@
    ],
    "snowPast": [
     {
-     "date": "2026-12-29",
-     "in": 0.0
-    },
-    {
      "date": "2026-12-30",
      "in": 0.0
     },
     {
      "date": "2026-12-31",
      "in": 0.0
-    }
-   ],
-   "snowNext": [
+    },
     {
      "date": "2027-01-01",
      "in": 0.0
-    },
+    }
+   ],
+   "snowNext": [
     {
      "date": "2027-01-02",
      "in": 0.0
@@ -250,17 +264,25 @@
     {
      "date": "2027-01-03",
      "in": 0.0
+    },
+    {
+     "date": "2027-01-04",
+     "in": 0.0
     }
    ],
-   "snowToday": 1.0
+   "snowToday": 0.0
   },
   "pns-2026-12-31": {
    "runs": 14,
    "lifts": 4
   },
+  "pns-2027-01-01": {
+   "runs": 14,
+   "lifts": 4
+  },
   "pns-current": {
-   "reportDate": "2026-12-31",
-   "checkedAt": "2026-12-31T21:39:50Z",
+   "reportDate": "2027-01-01",
+   "checkedAt": "2027-01-01T14:09:56Z",
    "base": "7-17\"",
    "newSnow": "0\"",
    "surface": "Machine groomed",
@@ -291,29 +313,29 @@
    ],
    "snowPast": [
     {
-     "date": "2026-12-29",
-     "in": 0.0
-    },
-    {
      "date": "2026-12-30",
      "in": 0.0
     },
     {
      "date": "2026-12-31",
      "in": 0.0
-    }
-   ],
-   "snowNext": [
+    },
     {
      "date": "2027-01-01",
      "in": 0.0
-    },
+    }
+   ],
+   "snowNext": [
     {
      "date": "2027-01-02",
      "in": 0.0
     },
     {
      "date": "2027-01-03",
+     "in": 0.0
+    },
+    {
+     "date": "2027-01-04",
      "in": 0.0
     }
    ],
