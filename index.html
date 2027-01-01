@@ -344,7 +344,7 @@ addEventListener('hashchange',route);
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b)V.pick(b.dataset.go)});
 route(true);
 const timer=setTimeout(()=>fail("Couldn't load the reports. Check your connection and reopen this page."),10000);
-async function pull(){try{const x=await fetch('data.json?t='+Math.floor(Date.now()/6e4),{cache:'no-store'});if(!x.ok)throw 0;docs=(await x.json()).docs;clearTimeout(timer);loaded=true;show()}catch{clearTimeout(timer);if(!loaded)fail("Couldn't load the reports. Check your connection and reopen this page.")}}
+async function pull(){try{const get=async u=>{const x=await fetch(u+'?t='+Math.floor(Date.now()/6e4),{cache:'no-store',signal:AbortSignal.timeout(6000)});if(!x.ok)throw 0;const j=await x.json();if(!j.docs||!j.docs.current)throw 0;return j};const got=(await Promise.allSettled([get('https://raw.githubusercontent.com/nealwalther/ski-maps/main/data.json'),get('data.json')])).filter(r=>r.status==='fulfilled').map(r=>r.value).sort((a,b)=>a.updated<b.updated?1:-1);if(!got.length)throw 0;docs=got[0].docs;clearTimeout(timer);loaded=true;show()}catch{clearTimeout(timer);if(!loaded)fail("Couldn't load the reports. Check your connection and reopen this page.")}}
 pull();setInterval(()=>document.hidden||pull(),6e5);document.addEventListener('visibilitychange',()=>document.hidden||pull());
 }</script>
 </body></html>
