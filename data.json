@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:51:20Z",
+ "updated": "2027-01-01T18:38:52Z",
  "docs": {
   "2026-12-28": {
    "runs": 9,
@@ -31,7 +31,7 @@
   },
   "boyne-current": {
    "reportDate": "2027-01-01",
-   "checkedAt": "2027-01-01T14:09:56Z",
+   "checkedAt": "2027-01-01T18:36:40Z",
    "base": "20\"",
    "newSnow": "1\"",
    "surface": "Machine groomed, variable",
@@ -64,7 +64,7 @@
     },
     {
      "date": "2027-01-01",
-     "in": 0.0
+     "in": 1.0
     }
    ],
    "snowNext": [
@@ -93,7 +93,7 @@
   },
   "crystal-current": {
    "reportDate": "2027-01-01",
-   "checkedAt": "2027-01-01T14:09:56Z",
+   "checkedAt": "2027-01-01T18:36:40Z",
    "base": "16-24\"",
    "newSnow": "0\"",
    "note": "",
@@ -151,7 +151,7 @@
   },
   "current": {
    "reportDate": "2027-01-01",
-   "checkedAt": "2027-01-01T14:09:56Z",
+   "checkedAt": "2027-01-01T18:36:40Z",
    "base": "Up to 24\"",
    "newSnow": "Dusting",
    "surface": "Machine groomed",
@@ -220,7 +220,7 @@
   },
   "highlands-current": {
    "reportDate": "2027-01-01",
-   "checkedAt": "2027-01-01T14:09:56Z",
+   "checkedAt": "2027-01-01T18:36:40Z",
    "base": "25\"",
    "newSnow": "0\"",
    "surface": "Machine groomed, variable",
@@ -282,7 +282,7 @@
   },
   "pns-current": {
    "reportDate": "2027-01-01",
-   "checkedAt": "2027-01-01T14:09:56Z",
+   "checkedAt": "2027-01-01T18:36:40Z",
    "base": "7-17\"",
    "newSnow": "0\"",
    "surface": "Machine groomed",
